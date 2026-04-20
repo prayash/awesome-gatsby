@@ -28,6 +28,7 @@ _Please read the [contribution guidelines](contributing.md) before contributing.
 
 - Check out the official [Gatsby Starters](https://www.gatsbyjs.org/docs/gatsby-starters/) page for an updated list of starter kits!
 - Check out the official [Gatsby Plugins](https://www.gatsbyjs.org/docs/plugins/) page for an updated list of super handy Gatsby plugins.
+- [@aeorank/gatsby](https://github.com/vinpatel/aeorank/tree/main/packages/gatsby) - Scores your Gatsby site's AI visibility and generates the 9 files (llms.txt, ai.txt, CLAUDE.md, ...) that ChatGPT and Perplexity read.
 
 ### IDEs
 
